@@ -87,5 +87,17 @@ body{
         width: 90%;
         text-align: center;
     }
+
+    .texto{
+        padding: 32px;
+        align-items: center;
+    }
+    .descripcion{
+        max-width: 100%;
+    }
+    .numeros{
+        flex-direction: column;
+        gap: 24px;  
+    }
     
 }
